@@ -1,0 +1,23 @@
+[project]
+name = "guarded-agent"
+version = "0.1.0"
+description = "A small, tested pattern for Claude agents that act on real data: narrow tools at three trust levels, an approval queue, fenced untrusted input, and a prompt-injection eval."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = ["anthropic>=2.0,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["eval: calls the real Claude API (costs money); run with `pytest evals -m eval`"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["guarded_agent"]
