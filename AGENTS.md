@@ -12,5 +12,6 @@ search; the hub one folder up has the shared rules (`../AGENTS.md`, `../docs/`).
 ## Themes
 
 This project shares lessons with the other projects through the theme files in `../hireeire/docs/themes/`. Its themes:
-`agent-safety.md` (agent safety), `ai-evaluation.md` (AI evaluation). Read them before you start. If the work teaches
-something another project could use, add one dated line to that theme's lessons.
+`agent-safety.md` (agent safety), `ai-evaluation.md` (AI evaluation), `identity-security.md` (identity and security).
+Read them before you start. If the work teaches something another project could use, add one dated line to that theme's
+lessons.
